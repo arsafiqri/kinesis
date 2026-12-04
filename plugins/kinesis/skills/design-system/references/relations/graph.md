@@ -1,0 +1,206 @@
+# Typed knowledge relations
+Direction: source → relation → target. `references` and `informs` are retrieval hints, not scheduling. `requires` points to the prerequisite; `derives` to a derivation reference; `constrains` to the constrained record; `implements` and `validates` identify realization/evaluation; `invalidates` points to affected evidence; `owned_by` points to canonical owner. Trace reverse requires/derives and forward invalidates for actual changed inputs. Bind conditions per project; cycles of real constraints require explicit resolution. V01–V11 are internal design mechanisms in [spatial and visual mechanisms](../operations/design-mechanisms.md).
+
+- **G01.1**: references → G02, T03, E01, F06, F38.
+- **G01.2**: references → G02, T03, E01, F06, F38.
+- **G01.3**: references → G02, T03, E01, F06, F38.
+- **G02.1**: references → G01, P02, T03, F08, F11.
+- **G02.2**: references → G01, P02, T03, F08, F11.
+- **G02.3**: references → G01, P02, T03, F08, F11, F09.
+- **G03.1**: references → G02, D04, T02, F07, F10, F40, F41; requires → G02.1.
+- **G03.2**: references → G02, D04, T02, F07, F10, F40, F41.
+- **G03.3**: references → G02, D04, T02, F07, F10, F40, F41; constrains → D04.2.
+- **G04.1**: references → G01, T02, T04, E02, F01, F02, F04, F05, F42; invalidates → G04.2.
+- **G04.2**: references → G01, T02, T04, E02, F01, F02, F04, F05, F42; derives → G04.1; invalidates → G04.3.
+- **G04.3**: references → G01, T02, T04, E02, F01, F02, F04, F05, F42.
+- **G05.1**: references → G02, G04, T04, S01, F09, F14, F15, F16, F17, F18; requires → T04.2; invalidates → G05.3.
+- **G05.2**: references → G02, G04, T04, S01, F09, F14, F15, F16, F17, F18; requires → G05.1; invalidates → S01.1.
+- **G05.3**: references → G02, G04, T04, S01, F09, F14, F15, F16, F17, F18; requires → G05.1; invalidates → G06.1, S06.2.
+- **G06.1**: references → G01, H04, D01, F19, F20, F43; invalidates → G06.2, H04.1.
+- **G06.2**: references → G01, H04, D01, F19, F20, F43; constrains → D03.3; invalidates → H06.2.
+- **G06.3**: references → G01, H04, D01, F19, F20, F43; invalidates → H04.2.
+- **P01.1**: references → S03, S04, D04.
+- **P01.2**: references → S03, S04, D04.
+- **P01.3**: references → S03, S04, D04.
+- **P02.1**: references → G02, G05, E01, F12, F13.
+- **P02.2**: references → G02, G05, E01, F12, F13.
+- **P02.3**: references → G02, G05, E01, F12, F13.
+- **P03.1**: references → P04, S04, H03, D05, F39.
+- **P03.2**: references → P04, S04, H03, D05, F39.
+- **P03.3**: references → P04, S04, H03, D05, F39.
+- **P04.1**: references → H04, T03, E02, F30, F31, F32, F44, F45, F46, F02; invalidates → P04.2, P04.3.
+- **P04.2**: references → H04, T03, E02, F30, F31, F32, F44, F45, F46; validates → P04.1; invalidates → H04.3, P03.1.
+- **P04.3**: references → H04, T03, E02, F30, F31, F32, F44, F45, F46; invalidates → P04.2, P05.2.
+- **P05.1**: references → P04, T03, D01, F32, F47, F02.
+- **P05.2**: references → P04, T03, D01, F32, F47.
+- **P05.3**: references → P04, T03, D01, F32, F47.
+- **P06.1**: references → P01, P02, P03, C06.
+- **P06.2**: references → P01, P02, P03, C06.
+- **P06.3**: references → P01, P02, P03, C06.
+- **S01.1**: references → G05, P02, S04, F14, F15.
+- **S01.2**: references → G05, P02, S04, F14, F15.
+- **S01.3**: references → G05, P02, S04, F14, F15.
+- **S02.1**: references → G04, T02, S05, F02, F03, F23, F24, F25, F28; requires → D02.1; invalidates → S05.1.
+- **S02.2**: references → G04, T02, S05, F02, F23, F24, F25, F28.
+- **S02.3**: references → G04, T02, S05, F02, F23, F24, F25, F28.
+- **S03.1**: references → P01, G05, S02, F02.
+- **S03.2**: references → P01, G05, S02, F02.
+- **S03.3**: references → P01, G05, S02, F02.
+- **S04.1**: references → H01, D01, P03.
+- **S04.2**: references → H01, D01, P03.
+- **S04.3**: references → H01, D01, P03.
+- **S05.1**: references → S02, T02, H04, F23, F25, F27, F24; invalidates → S05.2.
+- **S05.2**: references → S02, T02, H04, F23, F25, F27; invalidates → G06.3.
+- **S05.3**: references → S02, T02, H04, F23, F25, F27; constrains → D02.2.
+- **S06.1**: references → G04, S01, T04, E06, F26.
+- **S06.2**: references → G04, S01, T04, E06, F26; invalidates → S02.3, S05.1.
+- **S06.3**: references → G04, S01, T04, E06, F26; requires → S06.1.
+- **H01.1**: references → S04, D01, T01.
+- **H01.2**: references → S04, D01, T01.
+- **H01.3**: references → S04, D01, T01.
+- **H02.1**: references → H01, S04.
+- **H02.2**: references → H01, S04.
+- **H02.3**: references → H01, S04.
+- **H03.1**: references → P03, H01, E04, F20, F21, F22.
+- **H03.2**: references → P03, H01, E04, F20, F21, F22.
+- **H03.3**: references → P03, H01, E04, F20, F21, F22.
+- **H04.1**: references → G06, P04, T01, T06, F19, F20, F21, F31, F43.
+- **H04.2**: references → G06, P04, T01, T06, F19, F20, F21, F31, F43; validates → T01.3.
+- **H04.3**: references → G06, P04, T01, T06, F19, F20, F21, F31, F43.
+- **H05.1**: references → H01, D06, T05.
+- **H05.2**: references → H01, D06, T05.
+- **H05.3**: references → H01, D06, T05.
+- **H06.1**: references → G06, D06, T05.
+- **H06.2**: references → G06, D06, T05.
+- **H06.3**: references → G06, D06, T05.
+- **D01.1**: references → H01, T05, S04; invalidates → D01.2.
+- **D01.2**: references → H01, T05, S04; invalidates → D01.3, T05.2.
+- **D01.3**: references → H01, T05, S04; invalidates → H06.2.
+- **D02.1**: references → S05, S02, T02, F23, F24, F25, F28; invalidates → S02.1.
+- **D02.2**: references → S05, S02, T02, F23, F24, F25, F28, F03, F05.
+- **D02.3**: references → S05, S02, T02, F23, F24, F25, F28.
+- **D03.1**: references → G03, D01, H04.
+- **D03.2**: references → G03, D01, H04.
+- **D03.3**: references → G03, D01, H04.
+- **D04.1**: references → G01, G03, D05, F10, F33, F34, F35, F48.
+- **D04.2**: references → G01, G03, D05, F10, F33, F34, F35, F48.
+- **D04.3**: references → G01, G03, D05, F10, F33, F34, F35, F48.
+- **D05.1**: references → D01, D04, T06, H04, F02, F33, F34, F35, F36, F48.
+- **D05.2**: references → D01, D04, T06, H04, F02, F33, F34, F35, F36, F48; requires → D04.1, D04.2.
+- **D05.3**: references → D01, D04, T06, H04, F02, F33, F34, F35, F36, F48.
+- **D06.1**: references → H06, D01, T05; constrains → H06.3.
+- **D06.2**: references → H06, D01, T05.
+- **D06.3**: references → H06, D01, T05.
+- **C01.1**: references → G03, G05, S04, H06, E03.
+- **C01.2**: references → G03, G05, S04, H06, E03.
+- **C01.3**: references → G03, G05, S04, H06, E03.
+- **C02.1**: references → C01, E04, S06.
+- **C02.2**: references → C01, E04, S06.
+- **C02.3**: references → C01, E04, S06.
+- **C03.1**: references → C01, C05, E04.
+- **C03.2**: references → C01, C05, E04.
+- **C03.3**: references → C01, C05, E04.
+- **C04.1**: references → S04, H02, E04.
+- **C04.2**: references → S04, H02, E04.
+- **C04.3**: references → S04, H02, E04.
+- **C05.1**: references → C02, C03, C04, E04, F37.
+- **C05.2**: references → C02, C03, C04, E04, F37.
+- **C05.3**: references → C02, C03, C04, E04, F37; requires → E04.1.
+- **C06.1**: references → P06, S06, G04, P04, D05, F02, F04.
+- **C06.2**: references → P06, S06, G04, P04, D05, F02, F04, F42; requires → G04.2.
+- **C06.3**: references → P06, S06, G04, P04, D05, F02, F04.
+- **T01.1**: references → H01, H04, S04.
+- **T01.2**: references → H01, H04, S04; implements → D01.2.
+- **T01.3**: references → H01, H04, S04.
+- **T02.1**: references → S02, S05, G04, F23, F24, F25, F28, F29.
+- **T02.2**: references → S02, S05, G04, F23, F24, F25, F28, F29.
+- **T02.3**: references → S02, S05, G04, F23, F24, F25, F28, F29; implements → D02.2.
+- **T03.1**: references → G01, G02, P05, F06, F38.
+- **T03.2**: references → G01, G02, P05, F06, F38.
+- **T03.3**: references → G01, G02, P05, F06, F38.
+- **T04.1**: references → G05, T02, F14, F15, F16; invalidates → T04.2, T04.3.
+- **T04.2**: references → G05, T02, F14, F15, F16; invalidates → G05.2, G05.1.
+- **T04.3**: references → G05, T02, F14, F15, F16; invalidates → S06.2.
+- **T05.1**: references → D01, D06, H06; implements → D01.1.
+- **T05.2**: references → D01, D06, H06.
+- **T05.3**: references → D01, D06, H06; implements → D06.2.
+- **T06.1**: references → T01, T02, T03, T04, T05, E05, F36.
+- **T06.2**: references → T01, T02, T03, T04, T05, E05, F36.
+- **T06.3**: references → T01, T02, T03, T04, T05, E05, F36; validates → H04.2.
+- **E01.1**: references → G01, T06.
+- **E01.2**: references → G01, T06.
+- **E01.3**: references → G01, T06.
+- **E02.1**: references → G04, E01, F05, F40.
+- **E02.2**: references → G04, E01, F05, F40.
+- **E02.3**: references → G04, E01, F05, F40.
+- **E03.1**: references → E01, E02.
+- **E03.2**: references → E01, E02; constrains → E06.3.
+- **E03.3**: references → E01, E02.
+- **E04.1**: references → C05, H03, E03, F04, F42.
+- **E04.2**: references → C05, H03, E03, F04, F42.
+- **E04.3**: references → C05, H03, E03, F04, F42.
+- **E05.1**: references → E01, E02, S06.
+- **E05.2**: references → E01, E02, S06.
+- **E05.3**: references → E01, E02, S06.
+- **E06.1**: references → E03, E05, S06.
+- **E06.2**: references → E03, E05, S06; requires → S06.3; validates → E06.1.
+- **E06.3**: references → E03, E05, S06.
+- **F01**: owned_by → G04.2.
+- **F02**: owned_by → G04.2.
+- **F03**: owned_by → S02.1.
+- **F04**: owned_by → G04.2.
+- **F05**: owned_by → G04.3.
+- **F06**: owned_by → G01.2.
+- **F07**: owned_by → G03.1.
+- **F08**: owned_by → G02.3.
+- **F09**: owned_by → G05.3.
+- **F10**: owned_by → G03.3.
+- **F11**: owned_by → G02.2.
+- **F12**: owned_by → P02.1.
+- **F13**: owned_by → P02.1.
+- **F14**: owned_by → G05.2.
+- **F15**: owned_by → G05.2.
+- **F16**: owned_by → G05.3.
+- **F17**: owned_by → G05.3.
+- **F18**: owned_by → G05.3.
+- **F19**: owned_by → G06.2.
+- **F20**: owned_by → H03.3.
+- **F21**: owned_by → H03.3.
+- **F22**: owned_by → H03.2.
+- **F23**: owned_by → S02.1.
+- **F24**: owned_by → S02.1.
+- **F25**: owned_by → S02.1.
+- **F26**: owned_by → S06.2.
+- **F27**: owned_by → S05.1.
+- **F28**: owned_by → S02.3.
+- **F29**: owned_by → T02.1.
+- **F30**: owned_by → P04.2.
+- **F31**: owned_by → P04.2.
+- **F32**: owned_by → P04.3.
+- **F33**: owned_by → D04.1.
+- **F34**: owned_by → D05.1.
+- **F35**: owned_by → D05.2.
+- **F36**: owned_by → T06.1.
+- **F37**: owned_by → C05.1.
+- **F38**: owned_by → T03.1.
+- **F39**: owned_by → P03.1.
+- **F40**: owned_by → G03.1.
+- **F41**: owned_by → G03.2.
+- **F42**: owned_by → G04.2.
+- **F43**: owned_by → G06.3.
+- **F44**: owned_by → P04.2.
+- **F45**: owned_by → P04.1.
+- **F46**: owned_by → P04.1.
+- **F47**: owned_by → P05.1.
+- **F48**: owned_by → D05.2.
+- **V01**: informs → G03.1, G03.2, D04.2.
+- **V02**: informs → G02.3, G05.3.
+- **V03**: informs → G05.1, G05.2, S01.1.
+- **V04**: informs → G04.1, G04.3, G05.3, T02.1.
+- **V05**: informs → G05.1, G05.3, G06.1.
+- **V06**: informs → S04.2, S04.3, D01.2.
+- **V07**: informs → G03.3, D03.2, D03.3.
+- **V08**: informs → P01.3, P03.3.
+- **V09**: informs → S05.2, S05.3, D02.2.
+- **V10**: informs → G03.3, D04.2, D04.3.
+- **V11**: informs → G06.1, G06.2, H06.2, D05.2.

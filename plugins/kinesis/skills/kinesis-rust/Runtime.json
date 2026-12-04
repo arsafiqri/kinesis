@@ -1,0 +1,56 @@
+{
+  "engine": "Kinesis",
+  "version": "0.3.0",
+  "source_commit": "dcc81fb6bb67df31182e5d4dd10b5fd5c96bd89f",
+  "platform": {
+    "os": "linux",
+    "architecture": "x86_64",
+    "glibc_minimum": "2.35",
+    "compute": "CPU",
+    "headless": true
+  },
+  "package": {
+    "path": "runtime/kinesis-runtime-0.3.0-linux-x86_64-gnu.tar.gz",
+    "bytes": 33947720,
+    "sha256": "a800c07ae4626e987d5cc553460b3c94c8c5faf39b5687c32174302cab6f3602",
+    "binary_sha256": "a82213ba1bfc830d948076c46864d20295cc019d01bf464718a2910aae16b357",
+    "typescript_sha256": "f767cf6c372e6e04cb56098a8b4be84e98d3389accf6fb53326304fa1c305331",
+    "regular_file_tree_sha256": "0d2a4f06f2cb9ff1fef498bda0e3b76c6a89d9cef6e99d0d2146dafb02ccbb72"
+  },
+  "host_requirements": {
+    "native": [
+      "Linux x86-64 GNU",
+      "glibc >= 2.35",
+      "Bash",
+      "GNU tar",
+      "coreutils",
+      "GNU findutils",
+      "flock",
+      "writable cache and workspace with hard-link support"
+    ],
+    "typescript": [
+      "Node.js >= 22",
+      "npm for offline project setup"
+    ],
+    "rust": [
+      "compatible Rust compiler and Cargo",
+      "system linker"
+    ]
+  },
+  "external_runtime_fetch": false,
+  "install_prefix": "${KINESIS_CACHE_ROOT:-${XDG_CACHE_HOME:-$HOME/.cache}/kinesis}/plugin-runtime/kinesis-runtime-0.3.0-linux-x86_64-gnu",
+  "optional_assets": "User supplied fonts, media, models, SoundFonts.",
+  "scripts": {
+    "bootstrap": "Bootstrap.sh",
+    "install": "Install.sh",
+    "recover": "Recover.sh",
+    "check": "Check.sh",
+    "activate": "Env.sh"
+  },
+  "initialization": "on_demand_host_orchestration",
+  "local_recovery": {
+    "filename": "kinesis-runtime-0.3.0-linux-x86_64-gnu.tar.gz",
+    "identity": "Exact package size and SHA-256 above",
+    "transfer": "Bundled archive or authorized local file only"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "kinesis",
+  "owner": {
+    "name": "Arsafiqri"
+  },
+  "plugins": [
+    {
+      "name": "kinesis",
+      "source": "./plugins/kinesis",
+      "description": "Native audiovisual production for AI agents."
+    }
+  ]
+}

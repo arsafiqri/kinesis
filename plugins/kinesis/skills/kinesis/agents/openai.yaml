@@ -1,0 +1,5 @@
+interface:
+  display_name: Kinesis
+  short_description: Audiovisual direction
+  default_prompt: Create an original audiovisual composition.
+  brand_color: "#171923"

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kinesis",
+  "version": "1.0.0",
+  "description": "Native audiovisual production for AI agents.",
+  "author": {
+    "name": "Arsafiqri"
+  },
+  "homepage": "https://github.com/arsafiqri/kinesis",
+  "repository": "https://github.com/arsafiqri/kinesis",
+  "license": "LicenseRef-Kinesis-Use",
+  "keywords": [
+    "motion-graphics",
+    "animation",
+    "video",
+    "rust",
+    "typescript"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Kinesis",
+        "shortDescription": "Native audiovisual production",
+        "longDescription": "Create motion graphics, animation, kinetic typography, and audiovisual compositions with integrated design guidance and a native CPU runtime. Requires a compatible Linux execution environment.",
+        "developerName": "Arsafiqri",
+        "category": "Creativity",
+        "capabilities": [
+          "Motion graphics",
+          "Animation",
+          "Kinetic typography",
+          "Video editing",
+          "Audiovisual rendering"
+        ],
+        "websiteURL": "https://github.com/arsafiqri/kinesis",
+        "supportURL": "https://github.com/arsafiqri/kinesis/issues",
+        "defaultPrompt": [
+          "Create a cinematic motion graphic.",
+          "Design a kinetic typography sequence.",
+          "Edit and render an audiovisual composition."
+        ],
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "brandColor": "#302C27",
+        "brandColorDark": "#F4EFE5"
+      }
+    }
+  }
+}

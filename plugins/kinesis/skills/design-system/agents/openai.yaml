@@ -1,0 +1,5 @@
+interface:
+  display_name: Design System
+  short_description: Adaptive design intelligence
+  default_prompt: Design or refine the visual composition.
+  brand_color: "#302C27"

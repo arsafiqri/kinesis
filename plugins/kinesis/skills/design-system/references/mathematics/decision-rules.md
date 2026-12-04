@@ -1,0 +1,11 @@
+# Golden Ratio
+
+F01 is global reference for freely determined numerical design proportions from subpixel to website. F02 creates candidates, F03 divides net space, F04/F42 compare closeness, F05 resolves a valid scalar interval. Declare positive anchor and discrete or justified fractional exponent levels before generating; no retrospective exponent-fitting. Apply to type scale, line/shape/stroke, spacing, radius, icon sizes, shadows, motion, layout and candidate color intervals as meaningful; not to facts, price, data chart values, constants, normative thresholds, measured font metrics or required outcomes. Derived values follow canonical original formulas (e.g. F07/F16) rather than snapping to phi. Record chosen values, deviations and reasons. If no feasible solution, change representation or seek permission to revise requirement. No aesthetic or cosmological proof from ratio.
+
+## Implemented numeric provenance
+For a substantial implementation, record design decision, role, unit, local anchor and chosen exponent (or original formula), constraint or measured input, computed result, deviation and reason. Audit authored literals and variable references as well as actual used values. Classify manual values without evidence as untraced rather than back-fitting phi. Treat colors, illustrations, and dynamic constants according to role; preserve data and structural indices. A complete inventory is not a proof that all free proportions follow phi. For small authorized corrections, audit affected values only.
+
+
+# Boundary conditions
+
+Always verify dimensions, units, valid domains, nonnegative sizes, positive denominators, integer counts, available net space, exact threshold before rounding, actual content/locale and all intermediate motion states. F25 may return zero; one-column fallback still must meet min width. F28 monotonic condition explicitly defined. F07 invalid with negative radius; F41 minimum/independent modes are context-specific. F09 requires positive pill radius. F16 requires relevant symmetric cap model; use actual metrics if not applicable. F48 C1 continuity may overshoot; verify derivative roots and geometry. Reject infeasible constraints rather than fabricate pass. See formula registry and counterexamples.

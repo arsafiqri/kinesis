@@ -1,0 +1,20 @@
+{
+  "name": "kinesis",
+  "interface": {
+    "displayName": "Kinesis"
+  },
+  "plugins": [
+    {
+      "name": "kinesis",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kinesis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

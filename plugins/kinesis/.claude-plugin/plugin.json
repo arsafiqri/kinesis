@@ -1,0 +1,19 @@
+{
+  "name": "kinesis",
+  "displayName": "Kinesis",
+  "version": "1.0.0",
+  "description": "Native audiovisual production for AI agents.",
+  "author": {
+    "name": "Arsafiqri"
+  },
+  "homepage": "https://github.com/arsafiqri/kinesis",
+  "repository": "https://github.com/arsafiqri/kinesis",
+  "license": "LicenseRef-Kinesis-Use",
+  "keywords": [
+    "motion-graphics",
+    "animation",
+    "video",
+    "rust",
+    "typescript"
+  ]
+}

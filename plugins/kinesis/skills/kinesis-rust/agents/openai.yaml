@@ -1,0 +1,5 @@
+interface:
+  display_name: Kinesis Rust
+  short_description: Native CPU rendering
+  default_prompt: Author and render an audiovisual project.
+  brand_color: "#171923"
